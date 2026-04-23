@@ -1,0 +1,56 @@
+{
+  "schoolInfo": {
+    "name": "ALPHABET PUBLIC SCHOOL",
+    "established": "2018",
+    "founder": "Radha Krishna Jha",
+    "address": "Rajnagar Road, Belhwar, Madhubani, Bihar",
+    "pinCode": "847215",
+    "mobile": "+91 9835821278",
+    "email": "info@alphabetpublicschool.com"
+  },
+  "hero": {
+    "slides": [
+      {
+        "image": "assets/hero-1.jpg",
+        "title": "EMPOWERING MINDS FOR A BRIGHTER FUTURE",
+        "subtitle": "Experience Academic Excellence at ALPHABET PUBLIC SCHOOL"
+      },
+      {
+        "image": "assets/hero-2.jpg",
+        "title": "WHERE DISCIPLINE MEETS EXCELLENCE",
+        "subtitle": "Nurturing the Leaders of Tomorrow Since 2018"
+      }
+    ]
+  },
+  "notices": [
+    {
+      "id": 1,
+      "date": "2026-04-20",
+      "text": "Admissions are now open for the session 2026-27.",
+      "important": true
+    },
+    {
+      "id": 2,
+      "date": "2026-04-18",
+      "text": "Summer vacation starts from May 15th.",
+      "important": false
+    }
+  ],
+  "gallery": [
+    {
+      "id": 1,
+      "image": "assets/gallery-1.jpg",
+      "category": "Campus"
+    },
+    {
+      "id": 2,
+      "image": "assets/gallery-2.jpg",
+      "category": "Activities"
+    },
+    {
+      "id": 3,
+      "image": "assets/gallery-3.jpg",
+      "category": "Classroom"
+    }
+  ]
+}
